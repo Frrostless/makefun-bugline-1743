@@ -1,6 +1,6 @@
 """Self-incriminating bug line entry.
 
-Revision 3 of 5: rename sabotage. The five finalists were
+Revision 4 of 5: Marcus sequence. The five finalists were
 picked from an 18-candidate pool across five premise
 clusters; the champion is committed last. Writes the line
 to entry.txt under MAKEFUN_OUTPUT_DIR (default /output)
@@ -10,8 +10,8 @@ and prints it.
 import os
 
 LINE = (
-    "Search finds 0 results for \"Q3-final-FINAL\" since I "
-    "renamed it \"untitled (3)\" on Friday"
+    "Calendar lost my 2pm with Marcus after I declined it, "
+    "deleted the series, and emptied trash, in that order"
 )
 
 
