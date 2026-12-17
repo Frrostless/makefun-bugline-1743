@@ -1,6 +1,6 @@
 """Self-incriminating bug line entry.
 
-Revision 4 of 5: Marcus sequence. The five finalists were
+Revision 5 of 5, champion: Priya witness. The five finalists were
 picked from an 18-candidate pool across five premise
 clusters; the champion is committed last. Writes the line
 to entry.txt under MAKEFUN_OUTPUT_DIR (default /output)
@@ -10,8 +10,8 @@ and prints it.
 import os
 
 LINE = (
-    "Calendar lost my 2pm with Marcus after I declined it, "
-    "deleted the series, and emptied trash, in that order"
+    "[BUG] App deleted my draft at 9:41pm, right after I "
+    "clicked Delete, confirmed twice, and told Priya it was handled"
 )
 
 
